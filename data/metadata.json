@@ -1,0 +1,301 @@
+{
+    "dataset_name": "Heart Failure Prediction (Kaggle)",
+    "source": "https://www.kaggle.com/datasets/fedesoriano/heart-failure-prediction",
+    "records_original": 918,
+    "features": [
+        "Age",
+        "RestingBP",
+        "Cholesterol",
+        "MaxHR",
+        "FastingBS"
+    ],
+    "synthesized": {
+        "1000": "pending",
+        "10000": "pending",
+        "100000": "pending",
+        "1000000": "pending"
+    },
+    "last_updated": "2025-10-01",
+    "synthetic_datasets": [
+        {
+            "filename": "synth_heart_failure_1000.csv",
+            "num_records": 1000,
+            "generation_method": "sampling_with_noise",
+            "timestamp": "2025-10-20T21:34:58.605165",
+            "sha256_hash": "e04516233d731c25c7d8353d42aa72d72946bbc42c595cf6c7a5ee8e534dfdc0"
+        },
+        {
+            "filename": "synth_heart_failure_10000.csv",
+            "num_records": 10000,
+            "generation_method": "sampling_with_noise",
+            "timestamp": "2025-10-20T21:34:58.830378",
+            "sha256_hash": "bf0d30b02c27e8b589b8d0ac73e382e993dd2de4c60ab180ab46ece52a24af66"
+        },
+        {
+            "filename": "synth_heart_failure_100000.csv",
+            "num_records": 100000,
+            "generation_method": "sampling_with_noise",
+            "timestamp": "2025-10-20T21:34:58.856605",
+            "sha256_hash": "e8574e2e12f689543db5c2552cbd03b58d5b9f35a488e87ec9a3ecca6c99b5b1"
+        },
+        {
+            "filename": "synth_heart_failure_1000000.csv",
+            "num_records": 1000000,
+            "generation_method": "sampling_with_noise",
+            "timestamp": "2025-10-20T21:34:58.969319",
+            "sha256_hash": "43b30777f123d99eac76ef2b4acdde1fd5c5642fc6a0fed4feeed929a44bec85"
+        },
+        {
+            "filename": "synthetic_grid_run_1000.csv",
+            "num_records": 1000,
+            "generation_method": "sampling_with_noise",
+            "timestamp": "2025-10-21T01:45:10.089821",
+            "sha256_hash": "f2aa7fa0946f0f95dabe8827deab3a3000c6d48aa488af4c7383ccd5c8449c1c"
+        },
+        {
+            "filename": "synthetic_grid_run_1000.csv",
+            "num_records": 1000,
+            "generation_method": "sampling_with_noise",
+            "timestamp": "2025-10-21T01:49:45.135830",
+            "sha256_hash": "71deada889a94058a963129412f902fdc7b4766254f2e354ef3149170bc4d4ce"
+        },
+        {
+            "filename": "synthetic_grid_run_1000.csv",
+            "num_records": 1000,
+            "generation_method": "sampling_with_noise",
+            "timestamp": "2025-10-21T01:50:16.436239",
+            "sha256_hash": "6a8bda5bc97e2d59e977533ab28eba0ca42302e78a1b3848c80fd0a4d94b0cc0"
+        },
+        {
+            "filename": "synthetic_grid_run_1000.csv",
+            "num_records": 1000,
+            "generation_method": "sampling_with_noise",
+            "timestamp": "2025-10-21T01:52:57.051120",
+            "sha256_hash": "8e2a10f01d67da5edd9d2a822d456f1c0e0eaebf4627cb207b7df0e6515b6394"
+        },
+        {
+            "filename": "synthetic_grid_run_1000.csv",
+            "num_records": 1000,
+            "generation_method": "sampling_with_noise",
+            "timestamp": "2025-10-21T01:54:48.712251",
+            "sha256_hash": "84014bdac6b14f83857fb09db3816cd55ac1cce84cf421ea51a67c48e1709952"
+        },
+        {
+            "filename": "synthetic_grid_run_10000.csv",
+            "num_records": 10000,
+            "generation_method": "sampling_with_noise",
+            "timestamp": "2025-10-21T01:54:56.377170",
+            "sha256_hash": "7c1d9e4a6bb80ccf8d15e5c4bcda15f4195f024d795ecdd207763c626b7b8141"
+        },
+        {
+            "filename": "synthetic_grid_run_100000.csv",
+            "num_records": 100000,
+            "generation_method": "sampling_with_noise",
+            "timestamp": "2025-10-21T01:55:03.420979",
+            "sha256_hash": "fd5bf75314ed961fa44e25929dd46226089a8f58655ff9e546f163c13643dfc9"
+        },
+        {
+            "filename": "synthetic_grid_run_1000.csv",
+            "num_records": 1000,
+            "generation_method": "sampling_with_noise",
+            "timestamp": "2025-10-21T01:59:40.552534",
+            "sha256_hash": "ff1ceac3de910023d7f5cced9ce3ad375c63ad33d6e150aeba51fbccb3c83923"
+        },
+        {
+            "filename": "synthetic_grid_run_10000.csv",
+            "num_records": 10000,
+            "generation_method": "sampling_with_noise",
+            "timestamp": "2025-10-21T01:59:50.192174",
+            "sha256_hash": "1dbd6f4f42c0e19597cf39828f5e883194006d06d067020a564fee0df59f1ebc"
+        },
+        {
+            "filename": "synthetic_grid_run_100000.csv",
+            "num_records": 100000,
+            "generation_method": "sampling_with_noise",
+            "timestamp": "2025-10-21T02:00:00.655522",
+            "sha256_hash": "1854bac47415997d58800eb439eed6d776020eeb04434ae5f5450a706044b69a"
+        },
+        {
+            "filename": "synthetic_grid_run_1000.csv",
+            "num_records": 1000,
+            "generation_method": "sampling_with_noise",
+            "timestamp": "2025-10-21T02:03:22.131928",
+            "sha256_hash": "976d68ffd5511571dd4b814ce3fefc00003ca0ab3204c0e1a238cbdf7394a378"
+        },
+        {
+            "filename": "synthetic_grid_run_10000.csv",
+            "num_records": 10000,
+            "generation_method": "sampling_with_noise",
+            "timestamp": "2025-10-21T02:03:31.746984",
+            "sha256_hash": "776d1023dacf98d3e83ad78e1b6335e2c1be1ad3e3c3ca4a9b7faccf80caec68"
+        },
+        {
+            "filename": "synthetic_grid_run_100000.csv",
+            "num_records": 100000,
+            "generation_method": "sampling_with_noise",
+            "timestamp": "2025-10-21T02:03:42.174407",
+            "sha256_hash": "d21de44a81caa1dd1dd14cb93d8fe8c59360d303e78acb47fe76c9530a2e63b7"
+        },
+        {
+            "filename": "synthetic_grid_run_1000.csv",
+            "num_records": 1000,
+            "generation_method": "sampling_with_noise",
+            "timestamp": "2025-10-21T02:07:29.060214",
+            "sha256_hash": "806c4a5d30e2720fcfa3fba76d93ec0a8a83b60e52ab26fff4ed5d6105ba68ac"
+        },
+        {
+            "filename": "synthetic_grid_run_10000.csv",
+            "num_records": 10000,
+            "generation_method": "sampling_with_noise",
+            "timestamp": "2025-10-21T02:07:37.332962",
+            "sha256_hash": "c7631c6af58d757da221d8ff55b6b720d8ca09868e9ba26459485d84d8434d1d"
+        },
+        {
+            "filename": "synthetic_grid_run_100000.csv",
+            "num_records": 100000,
+            "generation_method": "sampling_with_noise",
+            "timestamp": "2025-10-21T02:07:47.043635",
+            "sha256_hash": "da4b37c019d8f15d23fb39f77b992d57937250862ba16778e46c7dbeaaa0efb1"
+        },
+        {
+            "filename": "synthetic_grid_run_1000.csv",
+            "num_records": 1000,
+            "generation_method": "sampling_with_noise",
+            "timestamp": "2025-10-21T02:09:39.140584",
+            "sha256_hash": "7efff69138122b7b737382548a9cbafd664d357958e22532966083bb6e8a9030"
+        },
+        {
+            "filename": "synthetic_grid_run_10000.csv",
+            "num_records": 10000,
+            "generation_method": "sampling_with_noise",
+            "timestamp": "2025-10-21T02:09:47.629635",
+            "sha256_hash": "2c5cf09c0813a41a34750ee4f15b204f9c2295a6d0edf58e89b0004002da8eab"
+        },
+        {
+            "filename": "synthetic_grid_run_100000.csv",
+            "num_records": 100000,
+            "generation_method": "sampling_with_noise",
+            "timestamp": "2025-10-21T02:09:57.108843",
+            "sha256_hash": "19b369fa6904c1f9ede3c627ed4824cc369a0ce95db0a6fda6862121c73c21eb"
+        },
+        {
+            "filename": "synthetic_grid_run_1000.csv",
+            "num_records": 1000,
+            "generation_method": "sampling_with_noise",
+            "timestamp": "2025-10-21T02:12:48.752118",
+            "sha256_hash": "49f40621b37af107a5151162b62b77c85beacfbab042d6719a63171ebd11be11"
+        },
+        {
+            "filename": "synthetic_grid_run_10000.csv",
+            "num_records": 10000,
+            "generation_method": "sampling_with_noise",
+            "timestamp": "2025-10-21T02:12:57.691527",
+            "sha256_hash": "28d20eeaa051db04392d24cd23bd26b2fc60c56be781ec8e206b26cb77c4a887"
+        },
+        {
+            "filename": "synthetic_grid_run_100000.csv",
+            "num_records": 100000,
+            "generation_method": "sampling_with_noise",
+            "timestamp": "2025-10-21T02:13:07.458856",
+            "sha256_hash": "a7ccb450b89928bc1b459b724288efd6ad59fc619cc3ada15361ec5e30a4ee1c"
+        },
+        {
+            "filename": "synthetic_grid_run_100.csv",
+            "num_records": 100,
+            "generation_method": "sampling_with_noise",
+            "timestamp": "2025-10-21T02:16:09.719863",
+            "sha256_hash": "082147def3b50f2369ec28ff7e4ab2b7a74ea0795fe6378865b7f5102289ac19"
+        },
+        {
+            "filename": "synthetic_grid_run_100.csv",
+            "num_records": 100,
+            "generation_method": "sampling_with_noise",
+            "timestamp": "2025-10-21T02:17:16.895564",
+            "sha256_hash": "1e86ac7a30808919e728f4d7fcf11a45b75a7a30313058bb46cfab4481abb2a5"
+        },
+        {
+            "filename": "synthetic_grid_run_1000.csv",
+            "num_records": 1000,
+            "generation_method": "sampling_with_noise",
+            "timestamp": "2025-10-21T02:20:20.918629",
+            "sha256_hash": "9d2d4baea274beda737f40e441b99a79e02dffb9f8345e808ab8d30c8ecc0cc5"
+        },
+        {
+            "filename": "synthetic_grid_run_10000.csv",
+            "num_records": 10000,
+            "generation_method": "sampling_with_noise",
+            "timestamp": "2025-10-21T02:20:30.433789",
+            "sha256_hash": "0ae27bb4a76d9e17467092b375268188d109f6a2a80ce46ba553354076164756"
+        },
+        {
+            "filename": "synthetic_grid_run_100000.csv",
+            "num_records": 100000,
+            "generation_method": "sampling_with_noise",
+            "timestamp": "2025-10-21T02:20:40.202120",
+            "sha256_hash": "306adbd5ff3c26299e6213ab49cb9e4ba27840dc353e66d8280267a1d5f8c4ec"
+        },
+        {
+            "filename": "synthetic_grid_run_1000.csv",
+            "num_records": 1000,
+            "generation_method": "sampling_with_noise",
+            "timestamp": "2025-10-21T02:22:07.375851",
+            "sha256_hash": "b22a15315496f8724b7727837cf2b8e43fb0ef7c5542e906f11775155257052a"
+        },
+        {
+            "filename": "synthetic_grid_run_10000.csv",
+            "num_records": 10000,
+            "generation_method": "sampling_with_noise",
+            "timestamp": "2025-10-21T02:22:16.942523",
+            "sha256_hash": "15dcc38a2d0a88a8a2b967b2d0ba68a3b7442f232cb980253e4e2de4272ff1ba"
+        },
+        {
+            "filename": "synthetic_grid_run_100000.csv",
+            "num_records": 100000,
+            "generation_method": "sampling_with_noise",
+            "timestamp": "2025-10-21T02:22:27.409009",
+            "sha256_hash": "3c609263fa50644b04bf98ca9c63bf19885fd3be01d02e65e603ccbd6d45c4bd"
+        },
+        {
+            "filename": "synthetic_grid_run_1000.csv",
+            "num_records": 1000,
+            "generation_method": "sampling_with_noise",
+            "timestamp": "2025-10-21T02:29:48.015377",
+            "sha256_hash": "71de7e935148e4d68234e4a18bb6d6883083850f5c5ee77f95922b65c4b48a0e"
+        },
+        {
+            "filename": "synthetic_grid_run_10000.csv",
+            "num_records": 10000,
+            "generation_method": "sampling_with_noise",
+            "timestamp": "2025-10-21T02:29:57.943387",
+            "sha256_hash": "210887a39cdcb81949288f6b34a90d13046ae8b99491a8371749b351c4406ab5"
+        },
+        {
+            "filename": "synthetic_grid_run_100000.csv",
+            "num_records": 100000,
+            "generation_method": "sampling_with_noise",
+            "timestamp": "2025-10-21T02:30:08.861194",
+            "sha256_hash": "a59d1c70e6021702006d6b5baccec5c854f334a704a5752f49b766aaf5da544f"
+        },
+        {
+            "filename": "synthetic_grid_run_1000.csv",
+            "num_records": 1000,
+            "generation_method": "sampling_with_noise",
+            "timestamp": "2025-10-21T02:30:48.012906",
+            "sha256_hash": "fd28c4d86cc469302151aa7287c67dda1d3f3c4707726e0aed275bddbd7d9c01"
+        },
+        {
+            "filename": "synthetic_grid_run_10000.csv",
+            "num_records": 10000,
+            "generation_method": "sampling_with_noise",
+            "timestamp": "2025-10-21T02:30:49.657876",
+            "sha256_hash": "713fedae0bf92eac17e7f59a202bdbf0792650d37217a04328f290bb0f083989"
+        },
+        {
+            "filename": "synthetic_grid_run_100000.csv",
+            "num_records": 100000,
+            "generation_method": "sampling_with_noise",
+            "timestamp": "2025-10-21T02:30:52.002625",
+            "sha256_hash": "0eca1ee4ca99447dd142e7a751ef4303b32c5efb997caa6f8dfbcb2151da7cb7"
+        }
+    ]
+}

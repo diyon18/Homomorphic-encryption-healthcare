@@ -1,0 +1,19 @@
+run_id,param_set,data_size,encryption_time,computation_time,decryption_time,initial_noise_proxy,final_noise_proxy,plaintext_mean,decrypted_mean,error,memory_peak_mb
+grid_s1000_pparams_8192_r1,params_8192.json,1000,0.009417103000032512,,,tracked,,53.27243,,'CKKSVector' object has no attribute 'rotate',137.8984375
+grid_s1000_pparams_8192_r2,params_8192.json,1000,0.009224333000020124,,,tracked,,53.27243,,'CKKSVector' object has no attribute 'rotate',2.1875
+grid_s1000_pparams_8192_r3,params_8192.json,1000,0.00813757399998849,,,tracked,,53.27243,,'CKKSVector' object has no attribute 'rotate',0.00390625
+grid_s1000_pparams_16384_r1,params_16384.json,1000,0.01814806600009433,,,tracked,,53.27243,,'CKKSVector' object has no attribute 'rotate',796.3125
+grid_s1000_pparams_16384_r2,params_16384.json,1000,0.018445346000021345,,,tracked,,53.27243,,'CKKSVector' object has no attribute 'rotate',5.75
+grid_s1000_pparams_16384_r3,params_16384.json,1000,0.018712036000010812,,,tracked,,53.27243,,'CKKSVector' object has no attribute 'rotate',1.00390625
+grid_s10000_pparams_8192_r1,params_8192.json,10000,0.023331262000056086,,,tracked,,53.541081999999996,,'CKKSVector' object has no attribute 'rotate',0.00390625
+grid_s10000_pparams_8192_r2,params_8192.json,10000,0.0190304660000038,,,tracked,,53.541081999999996,,'CKKSVector' object has no attribute 'rotate',0.0
+grid_s10000_pparams_8192_r3,params_8192.json,10000,0.018843665999952464,,,tracked,,53.541081999999996,,'CKKSVector' object has no attribute 'rotate',0.0
+grid_s10000_pparams_16384_r1,params_16384.json,10000,0.03677552299996023,,,tracked,,53.541081999999996,,'CKKSVector' object has no attribute 'rotate',7.875
+grid_s10000_pparams_16384_r2,params_16384.json,10000,0.05455723899990517,,,tracked,,53.541081999999996,,'CKKSVector' object has no attribute 'rotate',4.5
+grid_s10000_pparams_16384_r3,params_16384.json,10000,0.03605191300005117,,,tracked,,53.541081999999996,,'CKKSVector' object has no attribute 'rotate',3.00390625
+grid_s100000_pparams_8192_r1,params_8192.json,100000,0.14852969999992638,,,tracked,,53.4946283,,'CKKSVector' object has no attribute 'rotate',0.7734375
+grid_s100000_pparams_8192_r2,params_8192.json,100000,0.15495758500003376,,,tracked,,53.4946283,,'CKKSVector' object has no attribute 'rotate',0.984375
+grid_s100000_pparams_8192_r3,params_8192.json,100000,0.14832300900002338,,,tracked,,53.4946283,,'CKKSVector' object has no attribute 'rotate',1.0078125
+grid_s100000_pparams_16384_r1,params_16384.json,100000,0.24518186700004208,,,tracked,,53.4946283,,'CKKSVector' object has no attribute 'rotate',25.7109375
+grid_s100000_pparams_16384_r2,params_16384.json,100000,0.24911413400002402,,,tracked,,53.4946283,,'CKKSVector' object has no attribute 'rotate',1.0
+grid_s100000_pparams_16384_r3,params_16384.json,100000,0.23058368700003484,,,tracked,,53.4946283,,'CKKSVector' object has no attribute 'rotate',0.0

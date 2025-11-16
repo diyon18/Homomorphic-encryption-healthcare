@@ -1,0 +1,2 @@
+run_id,param_set,data_size,encryption_time,computation_time,decryption_time,initial_noise_proxy,final_noise_proxy,plaintext_mean,decrypted_mean,error,memory_peak_mb
+baseline_params_8192,params_8192.json,918,0.010503915000072084,0.3772781049999594,0.0039921009999943635,tracked,tracked,53.510893246187365,53.51080871445986,1.579710641594397e-06,4.8515625

@@ -1,0 +1,3 @@
+{"op": "encrypt", "time": 0.02026648799983377, "noise_proxy": "tracked"}
+{"op": "sum_computation", "time": 0.21846786000014617, "noise_proxy": "tracked"}
+{"op": "decrypt", "time": 0.0018049089999294665, "noise_proxy": "tracked"}

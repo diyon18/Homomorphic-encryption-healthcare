@@ -1,0 +1,35 @@
+{
+  "project_title": "Homomorphic Encryption for Healthcare Data Analysis",
+  "generation_date": "2025-10-26T00:29:05.287123",
+  "parameter_configuration": "params_8192.json",
+  "poly_modulus_degree": 8192,
+  "dataset": "Heart Failure Prediction Dataset",
+  "original_records": 918,
+  "synthetic_datasets_generated": [
+    1000,
+    10000,
+    100000
+  ],
+  "experiments_conducted": {
+    "baseline": 1,
+    "scaling": 10
+  },
+  "key_results": {
+    "average_error": 4.211093397164804e-07,
+    "max_error": 1.077803121941574e-06,
+    "min_error": 6.229430125403321e-08,
+    "data_sizes_tested": [
+      1000,
+      10000,
+      100000
+    ],
+    "encryption_time_range": {
+      "min": 0.0071786326667885,
+      "max": 0.1761820476666191
+    },
+    "computation_time_range": {
+      "min": 0.1962635800002013,
+      "max": 1.373073263999989
+    }
+  }
+}

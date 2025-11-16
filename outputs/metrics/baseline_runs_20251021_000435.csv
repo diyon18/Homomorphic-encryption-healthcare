@@ -1,0 +1,9 @@
+run_id,param_set,data_size,encryption_time,computation_time,decryption_time,initial_noise_proxy,final_noise_proxy,plaintext_mean,decrypted_mean,error,memory_peak_mb
+baseline_params_8192,params_8192.json,918,,,,,,53.510893246187365,,'Context' object has no attribute 'coeff_mod_bit_sizes',0.0
+baseline_params_16384,params_16384.json,918,,,,,,53.510893246187365,,'Context' object has no attribute 'coeff_mod_bit_sizes',3.0
+baseline_params_8192,params_8192.json,918,,,,,,53.510893246187365,,[Errno 2] No such file or directory: '/content/drive/MyDrive/he-healthcare-colab/outputs/keys/baseline_params_8192/secret_key.tsk',0.0
+baseline_params_16384,params_16384.json,918,,,,,,53.510893246187365,,[Errno 2] No such file or directory: '/content/drive/MyDrive/he-healthcare-colab/outputs/keys/baseline_params_16384/secret_key.tsk',1.0
+baseline_params_8192,params_8192.json,918,0.009928177999427135,0.2591759259994433,0.003204044999620237,,,53.510893246187365,54797.68550040256,1023.0472953477912,1.51171875
+baseline_params_16384,params_16384.json,918,0.0469327010005145,1.217770386999291,0.010586352000245824,,,53.510893246187365,0.09999397526217824,0.998131334216341,14.890625
+baseline_params_8192,params_8192.json,918,0.009632073999455315,0.21784584199940582,0.001970409999557887,tracked,tracked,53.510893246187365,54797.67847355798,1023.0471640316395,1.80078125
+baseline_params_16384,params_16384.json,918,0.03149668000060046,1.1249247730002025,0.01016238699958194,tracked,tracked,53.510893246187365,-0.05549507484939853,1.001037079956675,7.37890625

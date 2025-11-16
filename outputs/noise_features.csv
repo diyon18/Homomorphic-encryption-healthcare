@@ -1,0 +1,11 @@
+initial_noise_proxy,final_noise_proxy,num_operations,total_time,num_encrypt_ops,num_compute_ops,num_decrypt_ops,data_size,param_set,repeat,log_file
+tracked,tracked,3,0.07183747799945195,1,1,1,100,params_8192.json,1,grid_run_noise_trace_grid_s100_pparams_8192_r1.jsonl
+tracked,tracked,3,0.238883507999617,1,1,1,10000,params_8192.json,3,grid_run_noise_trace_grid_s10000_pparams_8192_r3.jsonl
+tracked,tracked,3,0.21453154000028007,1,1,1,1000,params_8192.json,2,grid_run_noise_trace_grid_s1000_pparams_8192_r2.jsonl
+tracked,tracked,3,0.18815464999988762,1,1,1,1000,params_8192.json,1,grid_run_noise_trace_grid_s1000_pparams_8192_r1.jsonl
+tracked,tracked,3,0.2405392569999094,1,1,1,10000,params_8192.json,2,grid_run_noise_trace_grid_s10000_pparams_8192_r2.jsonl
+tracked,tracked,3,0.2842817450000439,1,1,1,10000,params_8192.json,1,grid_run_noise_trace_grid_s10000_pparams_8192_r1.jsonl
+tracked,tracked,3,0.21458550800025478,1,1,1,1000,params_8192.json,3,grid_run_noise_trace_grid_s1000_pparams_8192_r3.jsonl
+tracked,tracked,3,1.9084747930000958,1,1,1,100000,params_8192.json,1,grid_run_noise_trace_grid_s100000_pparams_8192_r1.jsonl
+tracked,tracked,3,1.3656667219997871,1,1,1,100000,params_8192.json,2,grid_run_noise_trace_grid_s100000_pparams_8192_r2.jsonl
+tracked,tracked,3,1.3791265199997724,1,1,1,100000,params_8192.json,3,grid_run_noise_trace_grid_s100000_pparams_8192_r3.jsonl

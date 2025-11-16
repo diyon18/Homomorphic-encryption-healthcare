@@ -1,0 +1,8 @@
+{
+    "BASE_DIR": "/content/drive/MyDrive/he-healthcare-colab",
+    "DATA_DIR": "/content/drive/MyDrive/he-healthcare-colab/data",
+    "OUTPUTS_DIR": "/content/drive/MyDrive/he-healthcare-colab/outputs",
+    "PYTHON_VERSION": "3.12.12",
+    "TENSEAL_VERSION": "0.3.16",
+    "SETUP_TIMESTAMP": "2025-10-20T21:11:38.341815"
+}

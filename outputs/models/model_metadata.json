@@ -1,0 +1,18 @@
+{
+  "model_name": "gradient_boosting",
+  "training_date": "2025-10-21T04:23:44.201825",
+  "num_training_samples": 10,
+  "test_r2_score": 0.9996912060081247,
+  "test_rmse": 0.00990021882167023,
+  "test_mae": 0.009825245305500205,
+  "param_set_used": "params_8192.json",
+  "target_variable": "total_time",
+  "feature_columns": [
+    "num_operations",
+    "num_encrypt_ops",
+    "num_compute_ops",
+    "num_decrypt_ops",
+    "data_size",
+    "repeat"
+  ]
+}

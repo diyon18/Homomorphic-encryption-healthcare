@@ -1,0 +1,2 @@
+run_id,param_set,data_size,encryption_time,computation_time,decryption_time,initial_noise_proxy,final_noise_proxy,plaintext_mean,decrypted_mean,error,memory_peak_mb
+grid_s100_pparams_8192_r1,params_8192.json,100,0.006059899999854679,0.06380611799977487,0.0019714599998224003,tracked,tracked,53.74280000000001,53.7426306312002,3.151469588668399e-06,0.0
